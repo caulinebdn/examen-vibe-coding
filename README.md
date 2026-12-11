@@ -1,8 +1,8 @@
 # Examen · La Rustine
 
-Cauline Bidon
+Cauline Bidon 
 
-**Mon site en ligne** : https://caulinebdn.github.io/examen-vibe-coding/
+**Mon site en ligne** : https://github.com/caulinebdn/examen-vibe-coding/
 
 ---
 
