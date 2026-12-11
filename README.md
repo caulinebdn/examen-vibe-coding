@@ -1,8 +1,8 @@
 # Examen · La Rustine
 
-[Votre prénom et votre nom]
+Cauline Bidon 
 
-**Mon site en ligne** : [l'adresse de votre site GitHub Pages]
+**Mon site en ligne** : https://github.com/caulinebdn/examen-vibe-coding/
 
 ---
 
